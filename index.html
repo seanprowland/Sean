@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sean Rowland</title>
+    <meta name="description" content="Sean Rowland — personal site." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👋</text></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero">
+        <p class="eyebrow">Hey, I'm</p>
+        <h1>Sean Rowland</h1>
+        <p class="tagline">
+          Building things on the web. This is my corner of the internet —
+          more coming soon.
+        </p>
+
+        <nav class="links" aria-label="Social links">
+          <a href="https://github.com/seanprowland" target="_blank" rel="noopener">
+            GitHub
+          </a>
+          <a href="mailto:seanprowland@gmail.com">Email</a>
+        </nav>
+      </section>
+
+      <footer class="footer">
+        <span>© <span id="year"></span> Sean Rowland</span>
+      </footer>
+    </main>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

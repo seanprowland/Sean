@@ -1,0 +1,9 @@
+# Netlify configuration for a static site (no build step).
+[build]
+  publish = "."
+
+# Cache-bust: HTML is always revalidated so updates show immediately.
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
